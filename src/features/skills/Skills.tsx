@@ -47,17 +47,17 @@ const skillCategories: SkillCategory[] = [
     id: "backend",
     title: "Backend",
     skills: [
-      { id: "python", name: "Python", src: "/icons/python-original.svg", langName: "Python", level: 3, experience: "1\u00A0year" },
+      { id: "python", name: "Python", src: "/icons/python-original.svg", langName: "Python", level: 2, experience: "1\u00A0year" },
       { id: "django", name: "Django", src: "/icons/django-plain.svg", langName: "Django", level: 2, experience: "6\u00A0months" },
       { id: "java", name: "Java", src: "/icons/java-original.svg", langName: "Java", level: 3, experience: "6\u00A0months" },
-      { id: "spring", name: "Spring", src: "/icons/spring-original.svg", langName: "Spring", level: 3, experience: "5\u00A0months" },
+      { id: "spring", name: "SpringBoot", src: "/icons/spring-original.svg", langName: "SpringBoot", level: 3, experience: "5\u00A0months" },
     ],
   },
   {
     id: "database",
     title: "Database",
     skills: [
-      { id: "postgresql", name: "postgreSQL", src: "/icons/postgresql-original-wordmark.svg", langName: "postgreSQL", level: 2, experience: "3\u00A0months" },
+      { id: "postgresql", name: "postgreSQL", src: "/icons/postgresql-original-wordmark.svg", langName: "postgreSQL", level: 3, experience: "3\u00A0months" },
     ],
   },
 ];
@@ -106,7 +106,7 @@ const Skills: FC = memo(() => {
         {([1, 2, 3, 4, 5] as const).map((n, index) => (
           <span key={n}>
             {LEVEL_LABELS[n]}
-            {index !== 5 && " / "}
+            {index !== 4 && " / "}
             {n === 2 && <br className="block md:hidden" />}
           </span>
         ))}

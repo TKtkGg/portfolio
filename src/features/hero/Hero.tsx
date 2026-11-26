@@ -40,7 +40,7 @@ const Hero: FC = memo(() => {
                     Yuki Miyamoto
                 </h1>
                 <p className="mt-3 text-left text-3xl text-white/90">
-                    Web Developer
+                    Web Backend Engineer
                 </p>
             </div>
 

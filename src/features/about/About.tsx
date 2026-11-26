@@ -13,10 +13,10 @@ const tabs = [
 ]
 
 const tabContents: Record<(typeof tabs)[number]["id"], string> = {
-    intro: "初めまして、宮本侑季です！\nバックエンドエンジニア志望の高校2年生です！\nAIに頼り切りにならず、自分自身でコードを書くことを大切にしています。AIには補助的な役割を持たせ、設計の手伝いやコードレビューなどを行なってもらっています。\n現在の課題は設計や要件定義などの上流工程なので、これからはそこに対する学習を行っていきたいと考えています。",
-    skills: "【Frontend】\nReact / Next.js / TypeScript / JavaScript / HTML / CSS\n【Backend】\nPython / Django / Java / Spring\n【Database】\nPostgreSQL",
-    current: "現在は、基本情報技術者試験の勉強と個人開発を両立しています。個人開発では、現在Java×Next.jsを使った、SelfControlという予定管理アプリケーションを制作しています。",
-    career: "2025年4月\nKADOKAWAドワンゴ情報工科学院\nITプログラミング学部エンジニア専攻・\nS高等学校普通科 入学\n2028年3月\nKADOKAWAドワンゴ情報工科学院\nITプログラミング学部エンジニア専攻・\nS高等学校普通科 卒業予定",
+    intro: "初めまして、宮本侑季です！\nバックエンドエンジニア志望の高校2年生です！\nKADOKAWAドワンゴ情報工科学院という専門スクールに通い、日々プログラミングやITについて学んでいます。\n開発においては、要件定義とセキュリティを大切にしています。ユーザーに安心して使ってもらうサービスを作るためには、この二つの要素が欠かせないと考えています。",
+    skills: "【Frontend】\nReact / Next.js / TypeScript / JavaScript / HTML / CSS\n【Backend】\nPython / Django / Java / SpringBoot\n【Database】\nPostgreSQL\n【資格】\n基本情報技術者試験 合格 / TOEIC L&R Test 720点",
+    current: "現在は、主に学生向けチーム開発支援アプリのチーム開発を行なっています。\nSpringBoot×Next.jsを使ったアプリケーションで、私は要件定義の一部とバックエンドの基本機能を担当しています。\nまた、個人開発も並行して、ちょっとずつではありますが進めています。\n現在はLimit Exploreのセキュリティ向上と、SelfControlというアプリの開発を行なっています。",
+    career: "2025年4月\nKADOKAWAドワンゴ情報工科学院\nITプログラミング学部エンジニア専攻・\nS高等学校普通科ベーシック 入学\n2028年3月\nKADOKAWAドワンゴ情報工科学院\nITプログラミング学部エンジニア専攻・\nS高等学校普通科ベーシック 卒業予定",
 }
 
 const About: FC = memo(() => {
