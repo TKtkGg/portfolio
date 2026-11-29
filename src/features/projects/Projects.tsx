@@ -25,6 +25,7 @@ const projects: Project[] = [
         imageSrc: "/img/explore.png",
         imageAlt: "LimitExplore",
         techStack: ["Next.js", "Tailwind CSS", "TypeScript", "Java", "Spring-boot", "postgreSQL"],
+        demoUrl: "https://limit-explore.vercel.app/",
         githubUrl: "https://github.com/TKtkGg/explore-mass-game",
     },
     {

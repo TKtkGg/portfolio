@@ -15,7 +15,7 @@ const tabs = [
 const tabContents: Record<(typeof tabs)[number]["id"], string> = {
     intro: "初めまして、宮本侑季です！\nバックエンドエンジニア志望の高校2年生です！\nKADOKAWAドワンゴ情報工科学院という専門スクールに通い、日々プログラミングやITについて学んでいます。\n開発においては、要件定義とセキュリティを大切にしています。ユーザーに安心して使ってもらうサービスを作るためには、この二つの要素が欠かせないと考えています。",
     skills: "【Frontend】\nReact / Next.js / TypeScript / JavaScript / HTML / CSS\n【Backend】\nPython / Django / Java / SpringBoot\n【Database】\nPostgreSQL\n【資格】\n基本情報技術者試験 合格 / TOEIC L&R Test 720点",
-    current: "現在は、主に学生向けチーム開発支援アプリのチーム開発を行なっています。\nSpringBoot×Next.jsを使ったアプリケーションで、私は要件定義の一部とバックエンドの基本機能を担当しています。\nまた、個人開発も並行して、ちょっとずつではありますが進めています。\n現在はLimit Exploreのセキュリティ向上と、SelfControlというアプリの開発を行なっています。",
+    current: "現在は、主に学生向けチーム開発支援アプリのチーム開発を行なっています。\nSpringBoot×Next.jsを使ったアプリケーションで、私は要件定義の一部とバックエンドの基本機能を担当しています。\nまた、個人開発も並行して、ちょっとずつではありますが進めています。\n現在はSelfControlという自己管理アプリの開発を行なっています。",
     career: "2025年4月\nKADOKAWAドワンゴ情報工科学院\nITプログラミング学部エンジニア専攻・\nS高等学校普通科ベーシック 入学\n2028年3月\nKADOKAWAドワンゴ情報工科学院\nITプログラミング学部エンジニア専攻・\nS高等学校普通科ベーシック 卒業予定",
 }
 
